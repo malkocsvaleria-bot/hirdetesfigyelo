@@ -1,0 +1,13 @@
+{
+  "szabalyok": [
+    {"nev": "PS5 konzol", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/playstation/playstation_5/konzolok/index.html", "max_ar": 230000},
+    {"nev": "PS4 konzol", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/playstation/playstation_4/konzol/index.html", "max_ar": 50000},
+    {"nev": "Xbox Series S", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/xbox/xbox_series/xbox_series_s/index.html", "max_ar": 130000},
+    {"nev": "Xbox Series X", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/xbox/xbox_series/xbox_series_x/index.html", "max_ar": 240000},
+    {"nev": "Xbox One S", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/xbox/xbox_one/konzolok/index.html", "max_ar": 30000, "cimben_legyen": ["one s"]},
+    {"nev": "Xbox One X", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/xbox/xbox_one/konzolok/index.html", "max_ar": 50000, "cimben_legyen": ["one x"]},
+    {"nev": "PS5 kontroller", "oldal": "https://hardverapro.hu/aprok/szoftver_jatek/playstation/playstation_5/tartozekok/index.html", "max_ar": 12000, "cimben_legyen": ["kontroller", "controller", "dualsense"], "cimben_ne_legyen": ["csere"]}
+  ],
+  "tiltott_szavak": ["szerviz", "okosítás", "okositas", "javítás", "javitas", "számla", "szamla", "áfá", "afa ", "beszámítás", "beszamitas", "felvásárl", "felvasarl", "keresek", "keresem", "veszek", "vennék", "vennek", "bérlés", "berles", "kölcsönz"],
+  "csak_maganszemely": true
+}
