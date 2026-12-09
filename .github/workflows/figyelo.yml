@@ -1,0 +1,40 @@
+name: Hirdetésfigyelő
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  figyeles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests beautifulsoup4
+
+      - uses: actions/cache/restore@v4
+        with:
+          path: latott.json
+          key: latott-${{ github.run_id }}
+          restore-keys: latott-
+
+      - name: Hardverapró ellenőrzése
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python figyelo.py
+
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('latott.json') != ''
+        with:
+          path: latott.json
+          key: latott-${{ github.run_id }}
